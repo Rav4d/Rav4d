@@ -4,3 +4,11 @@ First-class Computer Science student at Covenant University, focused on
 offensive security: red teaming and penetration testing. I practise on
 hands-on labs and build small tools to understand how real vulnerabilities
 show up.
+## Featured projects
+
+- **[Passive Web Security Scanner](https://github.com/Rav4d/passive-web-security-scanner)**:
+  FastAPI and React app that reads a website's security headers and returns a
+  graded report with fixes. Passive checks only.
+- **[Cybersecurity Labs Portfolio](https://github.com/Rav4d/CyberSecurity-Labs-Portfolio)**:
+  TryHackMe network recon and traffic analysis write-ups, plus PortSwigger
+  web security labs.
