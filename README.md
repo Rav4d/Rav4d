@@ -12,3 +12,7 @@ show up.
 - **[Cybersecurity Labs Portfolio](https://github.com/Rav4d/CyberSecurity-Labs-Portfolio)**:
   TryHackMe network recon and traffic analysis write-ups, plus PortSwigger
   web security labs.
+  ## Skills
+
+**Security:** Nmap, Wireshark, tcpdump, Burp Suite, Kali Linux
+**Development:** Python, Java, React, MySQL, Bash, Git
