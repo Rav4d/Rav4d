@@ -19,4 +19,4 @@ show up.
 **Development:** Python, Java, React, MySQL, Bash, Git
 ## Contact
 
-[Email](mailto:destinyuwagboi8@gmail.com)
+Email: destinyuwagboi8@gmail.com
