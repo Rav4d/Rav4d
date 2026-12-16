@@ -20,3 +20,5 @@ show up.
 ## Contact
 
 Email: destinyuwagboi8@gmail.com
+
+LinkedIn: [linkedin.com/in/your-name](https://www.linkedin.com/in/your-name)
