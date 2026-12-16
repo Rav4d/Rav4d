@@ -21,4 +21,4 @@ show up.
 
 Email: destinyuwagboi8@gmail.com
 
-LinkedIn: [linkedin.com/in/your-name](https://www.linkedin.com/in/your-name)
+LinkedIn: [linkedin.com/in/your-name]([https://www.linkedin.com/in/your-name](https://www.linkedin.com/in/destiny-uwagboi-8a4b0a390))
